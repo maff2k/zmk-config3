@@ -1,0 +1,2 @@
+config SHIELD_MY_ARTSEY
+  def bool $(shields_list_contains,my_artsey)
