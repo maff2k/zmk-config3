@@ -1,3 +1,4 @@
 include:
-  - board: xiao_ble//zmk # use seeeduino_xiao_ble if pinned to v0.3
-    shield: my_artsey
+#  - board: xiao_ble//zmk # use seeeduino_xiao_ble if pinned to v0.3
+  - board: seeeduino_xiao_ble
+  shield: my_artsey
