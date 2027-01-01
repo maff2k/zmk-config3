@@ -1,0 +1,4 @@
+if SHIELD_MY_ARTSEY
+  config ZMK_KEYBOARD_NAME
+    default "ARTSEY XIAO"
+endif
